@@ -232,9 +232,10 @@ async def chat(data: dict):
     try:
         # Generate Gemini response
         response = await gemini_client.aio.models.generate_content(
-            model="gemini-3.8-flash",
+            model="gemini-3.5-flash-lite",
             contents=message,
         )
+        
 
         ai_response = response.text
 
